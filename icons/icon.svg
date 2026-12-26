@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Eigenes App-Symbol: stilisierter Burgturm auf dunklem Grund -->
+  <rect width="512" height="512" rx="96" fill="#1f2a37"/>
+  <path d="M136 420V214h40v-52h40v52h80v-52h40v52h40v206z" fill="#e0a83a"/>
+  <path d="M136 214v-62h44v34h32v-34h88v34h32v-34h44v62z" fill="#e0a83a"/>
+  <path d="M226 420v-84a30 30 0 0 1 60 0v84z" fill="#1f2a37"/>
+  <rect x="180" y="248" width="28" height="44" rx="14" fill="#1f2a37"/>
+  <rect x="304" y="248" width="28" height="44" rx="14" fill="#1f2a37"/>
+  <path d="M256 70v80" stroke="#e8e6e1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M261 74h70l-18 22 18 22h-70z" fill="#c0392b"/>
+</svg>
